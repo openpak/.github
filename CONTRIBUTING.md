@@ -1,48 +1,116 @@
 # Contributing to OpenPak
 
-Thanks for helping. OpenPak is in public alpha. The most useful things right now are clear bug
-reports and test results from real consoles and games.
+Thanks for helping. OpenPak is in **public alpha**. The most useful contributions right now are
+reproducible bug reports, real-hardware test results, bounded code fixes, and documentation or
+translation improvements.
 
-## Reporting problems
+This file is the organisation default for every repository under `github.com/openpak`. Individual
+repositories inherit these rules and override them only where they have a specific reason.
 
-- **A game doesn't work:** open an issue in the repository that serves it (the title's page on
-  [openpak.org/titles](https://openpak.org/titles) says which service it uses). Include the
-  console or emulator, firmware version, game version and region, the error code shown, and
-  what you did just before it happened.
-- **A website or account problem:** open an issue in [`website`](https://github.com/openpak/website)
-  or [`account`](https://github.com/openpak/account).
-- **Not sure where it goes:** use [Help](https://openpak.org/help) on the site once you are
-  signed in, and we'll move it to the right place.
-- **Security issues:** never in public. See [SECURITY](SECURITY.md).
+## Testers vs. developers: where to go
 
-Never attach game files, firmware, keys, `prod.keys`, PRODINFO or console dumps. Logs and
-screenshots are welcome.
+| If you want to… | Start here |
+| --- | --- |
+| Play or test on a Switch or Harbor | [Start here](https://docs.openpak.org/players/start-here/) and [openpak.org/downloads](https://openpak.org/downloads) |
+| Check whether a service is down | [status.openpak.org](https://status.openpak.org) |
+| Check whether a game is verified | [openpak.org/titles](https://openpak.org/titles) and [Verified titles](https://docs.openpak.org/contributors/verified-titles/) |
+| Report a game or connection issue | Open an issue in the repository that serves it (listed on the title's page at [openpak.org/titles](https://openpak.org/titles)), or use [Help](https://openpak.org/help) once signed in |
+| Report a website, account or linking bug | Open an issue in [`website`](https://github.com/openpak/website/issues) or [`account`](https://github.com/openpak/account/issues) |
+| Report a Switch Patcher, Harbor or app bug | Open an issue in [`switch-patcher`](https://github.com/openpak/switch-patcher/issues), [`harbor`](https://github.com/openpak/harbor/issues) or [`app`](https://github.com/openpak/app/issues) — report OpenPak fork bugs to the OpenPak fork, not upstream |
+| Pick up a bounded starter task | Browse the [Contributor backlog](https://docs.openpak.org/contributors/backlog/) and [Repository quickstarts](https://docs.openpak.org/contributors/quickstarts/) |
+| Ask a quick question | [OpenPak Discord](https://discord.gg/nMhjnsB6F6) |
+| Report a security vulnerability | **Never in public.** Follow [SECURITY.md](SECURITY.md) |
 
-Questions before you start? Ask on [Discord](https://discord.gg/nMhjnsB6F6).
+## Repository ownership
+
+OpenPak is not a monorepo: **each service, client and emulator is its own repository** with its
+own README, `CHANGELOG.md`, tests and releases. See the
+[Repository directory](https://docs.openpak.org/contributors/repositories/) for prefixes, topics
+and retired-project redirects.
+
+Repositories are owned by platform and area teams (`core`, `switch`, `wiiu-3ds`, `wii-ds`, `ps3`,
+`xbox`, `xbox360`, `clients`, `emulators`, plus reviewers and maintainers). Changes spanning
+multiple services are opened as one pull request per repository.
+
+## Reporting bugs and test results
+
+Include enough detail for someone else to reproduce the problem:
+
+- Console or emulator and its exact version (for emulators, also OS and GPU driver)
+- System firmware version (for Switch hardware: Atmosphère and OpenPak Switch Patcher versions)
+- Game title, exact update version and region (if applicable)
+- Exact error code shown on screen
+- Steps before the failure and whether it repeats
+- Sanitised logs or screenshots
+
+**Privacy and redaction rule — never attach:**
+
+- Passwords, session cookies, auth tokens, internal keys or email addresses
+- Game files, ROMs, firmware, `prod.keys`, `title.keys`, `PRODINFO`, certificates or console dumps
+- Raw, unredacted packet captures containing device certificates, tokens or other players' IP addresses
 
 ## Contributing code
 
-1. Open an issue first for anything bigger than a small fix, so we can agree on the approach.
-2. Fork, branch, and keep each pull request to one change.
-3. Run the repository's tests (`go test ./...` for the Go services; each README says how).
-4. Write commit messages in the imperative, describing what changed and why.
+1. **Discuss larger changes first.** Open an issue before starting work bigger than a small fix
+   so the approach is agreed before you invest time.
+2. **Fork and branch.** Keep each pull request focused on one change. Fork PR checks run with
+   read-only permissions and require no organisation secrets.
+3. **Run the repository's tests locally.**
+   - Go services (independent module check):
+     ```sh
+     GOWORK=off go vet ./...
+     GOWORK=off go test -race ./...
+     ```
+     Where the README documents database integration tests, run them against a throwaway local
+     PostgreSQL container (`go test -tags integration -race -count=1 ./...`).
+   - Node/TypeScript services (such as `nn-nncs`): `npm ci && npm run build` (and `npm test` where defined).
+   - Console clients, emulators and Flutter app: follow the exact build/test commands in the
+     repository README and [Repository quickstarts](https://docs.openpak.org/contributors/quickstarts/).
+   - Docs (`openpak/docs`): `mkdocs build --strict`.
+4. **Add a test with every fix.** For console-facing handlers, prefer value-stripped reply-shape
+   fixtures verified against a real console or emulator.
+5. **Write imperative commit messages** explaining what changed and why (for example:
+   `Add ban check to NAS login`).
 
-Each repository is independent and has its own README, `CHANGELOG.md` and build steps. The
-shared conventions and playbooks are on [docs.openpak.org](https://docs.openpak.org) (source: [`docs`](https://github.com/openpak/docs)).
+Shared conventions, architecture, port allocations and playbooks live on
+[docs.openpak.org](https://docs.openpak.org) (source: [`openpak/docs`](https://github.com/openpak/docs)).
 
-### Clean room
+## Clean-room rule
 
-Some implementations of the same services are source-available but not free software. Don't
-copy, port or paraphrase their code into OpenPak, and don't submit code you don't have the
-right to license. Facts are fine: ports, hostnames, wire formats and error codes. Say where they
-come from in the pull request.
+Some third-party implementations of the same console services are source-available under
+non-free or incompatible licences.
 
-### Licence
+- **Do not** copy, port, translate or paraphrase their source code, structure, schemas or comments.
+- **Do not** use leaked or confidential vendor material, SDKs or official signing keys.
+- **Facts are allowed:** ports, hostnames, endpoint paths, opcodes, wire field names/types and
+  error codes observed from consoles or public protocol documentation.
+- State where protocol facts in your pull request came from, and record non-obvious facts in the
+  repository's `docs/provenance.md`.
 
-OpenPak's own code is AGPL-3.0-only. Forks keep their upstream licence (each repository's
-LICENSE says which). By opening a pull request you agree that your contribution is released
-under the licence of that repository.
+Read the full [Clean-room rule](https://docs.openpak.org/contributors/clean-room/) before writing
+server code.
 
-## Conduct
+## Maintainers and triage expectations
 
-Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+OpenPak is a volunteer project in public alpha with **no staffed support hours or guaranteed
+response SLA**:
+
+- Maintainers run a **best-effort weekly triage sweep** across open issues and pull requests.
+- Security reports take priority over feature requests and regular bugs (see [SECURITY.md](SECURITY.md)).
+- Pull requests require maintainer review and passing clean-checkout checks before merge.
+- Release tags (`vX.Y.Z`) and production deployments are handled only by maintainers from
+  protected release workflows.
+
+## Licence
+
+OpenPak's own services and tools are licensed under **AGPL-3.0-only**. Forks (emulators and
+upstream-derived services/clients) keep their upstream licence — check each repository's
+`LICENSE` file. Documentation on `docs.openpak.org` is **CC BY-SA 4.0**.
+
+By opening a pull request, you agree that your contribution is licensed under the licence of the
+target repository.
+
+## Code of Conduct
+
+Everyone participating in OpenPak spaces agrees to follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).

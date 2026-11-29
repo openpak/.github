@@ -1,11 +1,20 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Security vulnerability
+  - name: Security vulnerability (private)
     url: https://github.com/openpak/.github/blob/main/SECURITY.md
-    about: Report security issues privately, never in a public issue.
+    about: Report security issues privately via GitHub Private Vulnerability Reporting or email — never in a public issue.
+  - name: Start here, downloads & recovery
+    url: https://docs.openpak.org/players/start-here/
+    about: Supported public-alpha setup paths, verification, uninstall and recovery steps.
   - name: Is OpenPak down?
     url: https://status.openpak.org
-    about: Check the status page before reporting an outage.
+    about: Check live service status before reporting an outage.
   - name: Does my game work?
     url: https://openpak.org/titles
-    about: The title list shows what was tested and what does not work yet.
+    about: Check the title catalogue and verified test evidence before filing a game report.
+  - name: Account or player support (signed in)
+    url: https://openpak.org/help
+    about: Open a private help ticket for account issues, console links, moderation reports or appeals.
+  - name: Community chat (Discord)
+    url: https://discord.gg/nMhjnsB6F6
+    about: Ask setup questions, coordinate multiplayer tests, or chat with contributors.

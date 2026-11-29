@@ -1,33 +1,69 @@
 # Security policy
 
-OpenPak runs accounts, console links and game sessions for real people, so security reports
-come first.
+OpenPak handles player accounts, linked consoles, sessions and online game traffic, so security
+reports come first.
 
-## Reporting a vulnerability
+## Reporting a vulnerability privately
 
-Report it privately. Do not open a public issue, pull request or discussion.
+**Never report a security vulnerability in a public GitHub issue, pull request, discussion or
+Discord channel.**
 
-- Preferred: GitHub's **Report a vulnerability** button on the affected repository's Security tab
-  (private vulnerability reporting).
-- Or email [contact@openpak.org](mailto:contact@openpak.org) with "Security" in the subject.
+Use one of these monitored private channels:
 
-Please include the affected service or repository, what an attacker can do, and the steps to
-reproduce. A proof of concept against your own account is fine. Do not access other people's
-accounts or data, do not degrade the service for others, and do not keep data you come across.
+1. **Preferred — GitHub Private Vulnerability Reporting:** open the affected repository on
+   `github.com/openpak`, go to the **Security** tab, and select **Report a vulnerability**.
+2. **Email:** send a report to [contact@openpak.org](mailto:contact@openpak.org) with
+   `[Security]` in the subject line.
 
-We will acknowledge a report within a week. We'll keep you informed while we fix it and credit
-you when the fix ships, unless you would rather stay anonymous.
+## What to include (and what to leave out)
+
+Please include:
+
+- The affected service, hostname or repository (and commit/version if known)
+- Impact: what an attacker can access, modify or disrupt
+- Minimal steps to reproduce or a proof of concept tested **only against your own account**
+
+Please **do not** include or send:
+
+- Other players' personal data, accounts or credentials
+- Raw console dumps, `prod.keys`, `PRODINFO`, firmware or copyrighted game files
+- Production secrets or full unredacted captures when a minimal redacted excerpt demonstrates the bug
+
+## Safe-harbour guidelines
+
+When researching a vulnerability:
+
+- Test only against your own accounts, consoles or a local self-hosted stack.
+- Do not access, modify or keep other people's data.
+- Do not run denial-of-service, flooding or destructive tests against `openpak.org` or its relays.
+
+## Triage and disclosure timeline
+
+OpenPak is a volunteer project in public alpha. Security reports still receive top priority:
+
+- **Acknowledgement:** best-effort target within **7 days**.
+- **Updates:** we will keep you informed as we reproduce, fix and verify the issue.
+- **Disclosure:** please coordinate public disclosure until a fix is deployed to `openpak.org`
+  and released. We will credit you in release notes unless you prefer to stay anonymous.
 
 ## Scope
 
-In scope: every repository in this organisation and the services at `openpak.org` and its
-subdomains.
+**In scope:**
 
-Out of scope: the consoles' own firmware and the games themselves, upstream projects we fork
-(report to them; tell us too if our fork is affected), denial-of-service tests and social
-engineering.
+- Active repositories under `github.com/openpak`
+- Live services on `openpak.org` and its subdomains (`*.openpak.org`)
+- Official OpenPak client releases (`switch-patcher`, `harbor`, `app` and active console patchers)
+
+**Out of scope:**
+
+- Archived or retired repositories (see the
+  [retired-project directory](https://docs.openpak.org/contributors/repositories/#retired-and-superseded-projects))
+- Console vendors' own firmware and retail games
+- Upstream projects we fork (report upstream vulnerabilities to the upstream project; also let us
+  know privately if an OpenPak fork is affected)
+- Denial-of-service / volumetric load testing, spam and social engineering
 
 ## Supported versions
 
-Only the latest release of each service, and what currently runs on openpak.org, are supported.
-OpenPak is in alpha; there are no long-term branches.
+Only the latest release of each active service and client, and what currently runs on
+`openpak.org`, are supported. OpenPak is in public alpha; there are no long-term support branches.

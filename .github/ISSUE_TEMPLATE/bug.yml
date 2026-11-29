@@ -1,32 +1,48 @@
 name: Bug report
-description: Something on OpenPak doesn't work
+description: Report a broken feature, crash, or connection error
+labels: ["bug"]
 body:
-  - type: input
-    id: device
+  - type: markdown
     attributes:
-      label: Console or emulator
-      description: For example "Switch, firmware 23.0.1, Atmosphère 1.12.1" or "Harbor 0.5 on Linux"
+      value: |
+        Please check [status.openpak.org](https://status.openpak.org) and [Troubleshooting](https://docs.openpak.org/players/troubleshooting/) first.
+        **Never report security vulnerabilities here** — use [SECURITY.md](https://github.com/openpak/.github/blob/main/SECURITY.md).
+  - type: input
+    id: client
+    attributes:
+      label: Console, emulator, or client version
+      description: Exact device/OS, firmware, CFW/patcher version, or emulator build (state whether release or nightly).
+      placeholder: "e.g. Switch fw 23.0.1 + Atmosphère 1.12.1 + Switch Patcher v0.3.33, or Harbor Linux v0.3.3"
     validations:
       required: true
   - type: input
     id: game
     attributes:
-      label: Game, version and region
-      description: Leave empty if it isn't about a game.
+      label: Game, version, and region (if applicable)
+      description: Leave blank if this is not about a specific game.
+      placeholder: "e.g. Full Metal Furies v00050000 (US)"
   - type: input
-    id: code
+    id: error_code
     attributes:
-      label: Error code
-      description: As shown on screen, for example 2124-0041.
+      label: Error code or exact message
+      description: Copy the exact code or message shown on screen.
+      placeholder: "e.g. 2124-0041"
   - type: textarea
-    id: what
+    id: repro
     attributes:
-      label: What happened
-      description: What you did, what you expected, and what happened instead.
+      label: Steps to reproduce
+      description: What you did, what you expected, what happened instead, and whether it repeats every time.
     validations:
       required: true
   - type: textarea
-    id: logs
+    id: evidence
     attributes:
-      label: Logs or screenshots
-      description: Never attach game files, firmware, keys or console dumps.
+      label: Redacted logs or screenshots
+      description: Paste only redacted excerpts or screenshots. Remove tokens, passwords, email addresses, and raw IP addresses.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and content check
+      options:
+        - label: I confirm this report contains NO passwords, auth tokens, cookies, email addresses, `prod.keys`, `PRODINFO`, firmware, game files, or raw sensitive packet captures.
+          required: true

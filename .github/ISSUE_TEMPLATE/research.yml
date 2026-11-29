@@ -1,0 +1,40 @@
+name: Protocol / compatibility research
+description: Track a bounded protocol investigation with a clear evidence objective
+labels: ["research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Research issues document **measured** console or protocol behaviour.
+        Read the [Clean-room rule](https://docs.openpak.org/contributors/clean-room/) and
+        [Bringing a game online](https://docs.openpak.org/contributors/online-compatibility/) before posting.
+  - type: input
+    id: target
+    attributes:
+      label: Target protocol, service, or game
+      placeholder: "e.g. switch-nex matchmaking method 0x1E / Title XYZ"
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Evidence objective
+      description: What exact question does this investigation answer, and what constitutes a measured result?
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Current observations (sanitised)
+      description: State what is measured vs. inferred, exact client/firmware/game versions, and which layer fails.
+    validations:
+      required: true
+  - type: checkboxes
+    id: cleanroom
+    attributes:
+      label: Clean-room and privacy check
+      options:
+        - label: All observations come from allowed sources (own console/emulator runs or public protocol documentation) with no copied incompatible code or leaked vendor material.
+          required: true
+        - label: No raw packet captures with secrets, tokens, certificates, keys, firmware, or decompiled code are attached.
+          required: true
