@@ -196,8 +196,8 @@ Two different things are possible, and the
   takes a shorter path. Accounts, friends and matchmaking stay on openpak.org, and a node holds
   none of them. Every node is approved by a person at OpenPak, and each server on a node has its
   own key, and neither the node key nor a server key can read accounts, friends or links. The
-  [node setup package](https://github.com/openpak/node) is the code a node runs. The docs say
-  the compose setup is not published yet. Read
+  [node setup package](https://github.com/openpak/node) is the code a node runs (public Compose
+  setup; volunteer recruitment remains gated behind alpha operational readiness). Read
   [how federation works](https://docs.openpak.org/self-hosting/federation/) and
   [becoming a federation node](https://docs.openpak.org/self-hosting/become-a-node/).
 

@@ -31,7 +31,7 @@ is at [openpak.org/features](https://openpak.org/features).
 
 | Platform | Track | What you need |
 | --- | --- | --- |
-| **Nintendo Switch** | **Public alpha** — accounts, console link, friends, NSO check, avatars; partial presence, invitations, matchmaking and cloud saves | Switch with Atmosphère 1.12.1 (fw 22.5.0 / 23.0.0 / 23.0.1) + [OpenPak Switch Patcher](https://github.com/openpak/switch-patcher/releases/latest), or [Harbor](https://github.com/openpak/harbor/releases/latest) |
+| **Nintendo Switch** | **Public alpha** — accounts, console link, friends, NSO check, avatars; partial presence, invitations, matchmaking and cloud saves | Switch with Atmosphère 1.12.2 (fw 22.5.0 / 23.0.0 / 23.0.1 / 23.5.0) + [OpenPak Switch Patcher](https://github.com/openpak/switch-patcher/releases/latest), or [Harbor](https://github.com/openpak/harbor/releases/latest) |
 | Wii U and 3DS | Development track (not in public alpha) | [OpenPak Wii U Patcher](https://github.com/openpak/wiiu-patcher) or [OpenPak 3DS Patcher](https://github.com/openpak/3ds-patcher) |
 | Wii and DS | Development track (not in public alpha) | [OpenPak Wii Patcher](https://github.com/openpak/wii-patcher) or [OpenPak DS Patcher](https://github.com/openpak/ds-patcher) |
 | Xbox and Xbox 360 | Development track (not in public alpha) | DNS setup / experimental emulators ([Berth](https://github.com/openpak/berth), [Wharf](https://github.com/openpak/wharf)); patchers not released yet |

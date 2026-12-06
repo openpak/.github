@@ -12,7 +12,7 @@ body:
     attributes:
       label: Console, emulator, or client version
       description: Exact device/OS, firmware, CFW/patcher version, or emulator build (state whether release or nightly).
-      placeholder: "e.g. Switch fw 23.0.1 + Atmosphère 1.12.1 + Switch Patcher v0.3.33, or Harbor Linux v0.3.3"
+      placeholder: "e.g. Switch fw 23.5.0 + Atmosphère 1.12.2 + Switch Patcher v0.3.35, or Harbor Linux v0.3.10"
     validations:
       required: true
   - type: input
