@@ -3,7 +3,7 @@
 This page explains what OpenPak is for and how its parts connect. The first half is for players.
 The second half is a map for people who want to read or change the code.
 
-OpenPak is in **public alpha**. Things will break, data may be reset, and there is no uptime
+OpenPak is preparing for public alpha. Things will break, data may be reset, and there is no uptime
 promise. Which platforms and games work today is in the
 [status table on the organisation page](README.md#where-each-platform-stands) and, per game, at
 [openpak.org/titles](https://openpak.org/titles). This page describes the design, not a promise
@@ -234,7 +234,7 @@ Only OpenPak and its approved nodes may use the OpenPak name and logo.
 
 ## How mature is it
 
-Public alpha. Switch is the furthest along, Wii U, 3DS, Wii and DS are in beta, and Xbox,
+Switch is the furthest along. Wii U, 3DS, Wii and DS are in beta, and Xbox,
 Xbox 360 and PlayStation 3 are in development. PSP, PS2 and Vita are planned. A repository
 existing for a platform does not mean the platform works. Check the
 [status table](README.md#where-each-platform-stands), the

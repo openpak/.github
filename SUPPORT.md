@@ -1,6 +1,6 @@
 # Getting help and support
 
-OpenPak is a volunteer project in **public alpha**. Support is best-effort, with **no staffed
+OpenPak is a volunteer project preparing for public alpha. Support is best-effort, with **no staffed
 support hours and no promised response time or uptime guarantee**.
 
 ## Before opening a request (no login required)

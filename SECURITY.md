@@ -39,7 +39,7 @@ When researching a vulnerability:
 
 ## Triage and disclosure timeline
 
-OpenPak is a volunteer project in public alpha. Security reports still receive top priority:
+OpenPak is a volunteer project preparing for public alpha. Security reports still receive top priority:
 
 - **Acknowledgement:** best-effort target within **7 days**.
 - **Updates:** we will keep you informed as we reproduce, fix and verify the issue.
@@ -66,4 +66,4 @@ OpenPak is a volunteer project in public alpha. Security reports still receive t
 ## Supported versions
 
 Only the latest release of each active service and client, and what currently runs on
-`openpak.org`, are supported. OpenPak is in public alpha; there are no long-term support branches.
+`openpak.org`, are supported. There are no long-term support branches.

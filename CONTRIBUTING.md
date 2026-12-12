@@ -1,6 +1,6 @@
 # Contributing to OpenPak
 
-Thanks for helping. OpenPak is in **public alpha**. The most useful contributions right now are
+Thanks for helping. OpenPak is preparing for public alpha. The most useful contributions right now are
 reproducible bug reports, real-hardware test results, bounded code fixes, and documentation or
 translation improvements.
 
@@ -92,7 +92,7 @@ server code.
 
 ## Maintainers and triage expectations
 
-OpenPak is a volunteer project in public alpha with **no staffed support hours or guaranteed
+OpenPak is a volunteer project preparing for public alpha with **no staffed support hours or guaranteed
 response SLA**:
 
 - Maintainers run a **best-effort weekly triage sweep** across open issues and pull requests.
