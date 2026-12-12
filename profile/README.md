@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/openpak/.github/main/profile/brand/openpak-icon-512.png" width="88" height="88" alt="">
+
 # OpenPak
 
 **An open replacement online network for Nintendo, Xbox and PlayStation consoles, and for the
@@ -11,6 +13,7 @@ Only the network side is replaced.
 [Start here](https://docs.openpak.org/players/start-here/) ·
 [openpak.org](https://openpak.org) ·
 [Docs](https://docs.openpak.org) ·
+[Brand kit](https://github.com/openpak/.github/tree/main/profile/brand) ·
 [Status](https://status.openpak.org) ·
 [Titles](https://openpak.org/titles) ·
 [Downloads](https://openpak.org/downloads) ·
@@ -19,19 +22,19 @@ Only the network side is replaced.
 **New here? Read [how OpenPak fits together](https://github.com/openpak/.github/blob/main/profile/ARCHITECTURE.md).**
 
 > [!WARNING]
-> OpenPak is in **public alpha**. Things will break, accounts and cloud saves may be reset without
+> OpenPak is preparing for public alpha. Things will break, accounts and cloud saves may be reset without
 > notice, and there is no uptime promise or staffed support window. Keep your own backups and
 > please report what you find.
 
 ## Where each platform stands
 
-The public alpha focuses on **Nintendo Switch hardware** and **Harbor**. Other console families
+The planned public alpha focuses on **Nintendo Switch hardware** and **Harbor**. Other console families
 are visible development tracks and are not yet part of the public alpha. Live per-feature status
 is at [openpak.org/features](https://openpak.org/features).
 
 | Platform | Track | What you need |
 | --- | --- | --- |
-| **Nintendo Switch** | **Public alpha** — accounts, console link, friends, NSO check, avatars; partial presence, invitations, matchmaking and cloud saves | Switch with Atmosphère 1.12.2 (fw 22.5.0 / 23.0.0 / 23.0.1 / 23.5.0) + [OpenPak Switch Patcher](https://github.com/openpak/switch-patcher/releases/latest), or [Harbor](https://github.com/openpak/harbor/releases/latest) |
+| **Nintendo Switch** | **Alpha candidate** — accounts, console link, friends, NSO check, avatars; partial presence, invitations, matchmaking and cloud saves | Switch with Atmosphère 1.12.2 (fw 22.5.0 / 23.0.0 / 23.0.1 / 23.5.0) + [OpenPak Switch Patcher](https://github.com/openpak/switch-patcher/releases/latest), or [Harbor](https://github.com/openpak/harbor/releases/latest) |
 | Wii U and 3DS | Development track (not in public alpha) | [OpenPak Wii U Patcher](https://github.com/openpak/wiiu-patcher) or [OpenPak 3DS Patcher](https://github.com/openpak/3ds-patcher) |
 | Wii and DS | Development track (not in public alpha) | [OpenPak Wii Patcher](https://github.com/openpak/wii-patcher) or [OpenPak DS Patcher](https://github.com/openpak/ds-patcher) |
 | Xbox and Xbox 360 | Development track (not in public alpha) | DNS setup / experimental emulators ([Berth](https://github.com/openpak/berth), [Wharf](https://github.com/openpak/wharf)); patchers not released yet |
@@ -47,7 +50,7 @@ OpenPak like a real console. Report OpenPak fork issues to the OpenPak repo, not
 
 | Emulator | Console | Based on | State |
 | --- | --- | --- | --- |
-| [Harbor](https://github.com/openpak/harbor) | Switch | Eden | **Public alpha** (Linux x86_64 and Android ARM64; replaces retired Switch forks) |
+| [Harbor](https://github.com/openpak/harbor) | Switch | Eden | **Alpha candidate** (Linux x86_64 and Android ARM64; replaces retired Switch forks) |
 | [Quay](https://github.com/openpak/quay) | Wii U | Cemu | Early development track (replaces retired Cemu fork) |
 | [Marina](https://github.com/openpak/marina) | Wii, GameCube | Dolphin | Early development track (replaces retired Dolphin fork) |
 | [Azahar](https://github.com/openpak/azahar) | 3DS | Azahar | Transitional development track (no public download) |
