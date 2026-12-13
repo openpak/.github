@@ -17,7 +17,7 @@ Only the network side is replaced.
 [Status](https://status.openpak.org) ·
 [Titles](https://openpak.org/titles) ·
 [Downloads](https://openpak.org/downloads) ·
-[Discord](https://discord.gg/nMhjnsB6F6)
+[Discord](https://discord.gg/dmztkueT5u)
 
 **New here? Read [how OpenPak fits together](https://github.com/openpak/.github/blob/main/profile/ARCHITECTURE.md).**
 
@@ -113,7 +113,7 @@ emulator projects listed above. Forked code keeps its original licence and credi
 - **Contribute:** read [CONTRIBUTING.md](https://github.com/openpak/.github/blob/main/CONTRIBUTING.md)
 - **Get help:** read [SUPPORT.md](https://github.com/openpak/.github/blob/main/SUPPORT.md) or visit [openpak.org/help](https://openpak.org/help)
 - **Security issues:** report privately via [SECURITY.md](https://github.com/openpak/.github/blob/main/SECURITY.md)
-- **Community:** [Discord](https://discord.gg/nMhjnsB6F6) · **Contact:** [contact@openpak.org](mailto:contact@openpak.org)
+- **Community:** [Discord](https://discord.gg/dmztkueT5u) · **Contact:** [contact@openpak.org](mailto:contact@openpak.org)
 
 <sub>OpenPak is an independent community project. It is not affiliated with, endorsed by or
 sponsored by Nintendo, Microsoft or Sony. All trademarks belong to their owners.</sub>

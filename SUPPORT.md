@@ -20,7 +20,7 @@ support hours and no promised response time or uptime guarantee**.
 | --- | --- |
 | Account, console link, moderation report or suspension appeal (signed in) | [openpak.org/help](https://openpak.org/help) |
 | Bug in a specific service, game server, patcher or emulator (no OpenPak login required) | Open an issue in that repository under [github.com/openpak](https://github.com/openpak) (see [CONTRIBUTING.md](CONTRIBUTING.md)) |
-| Quick questions and community troubleshooting | [OpenPak Discord](https://discord.gg/nMhjnsB6F6) |
+| Quick questions and community troubleshooting | [OpenPak Discord](https://discord.gg/dmztkueT5u) |
 | Account lockout, pre-login help, privacy/data request, Code of Conduct or general contact | [contact@openpak.org](mailto:contact@openpak.org) |
 | Security vulnerability | **Private only** — follow [SECURITY.md](SECURITY.md) |
 

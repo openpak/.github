@@ -213,7 +213,7 @@ Only OpenPak and its approved nodes may use the OpenPak name and logo.
 4. [Set up your console or emulator](https://docs.openpak.org/players/setup/)
 5. Stuck? [Troubleshooting](https://docs.openpak.org/players/troubleshooting/) and the
    [FAQ](https://docs.openpak.org/players/faq/), then the
-   [Discord](https://discord.gg/nMhjnsB6F6).
+   [Discord](https://discord.gg/dmztkueT5u).
 
 **Contributors**
 

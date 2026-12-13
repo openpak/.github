@@ -18,7 +18,7 @@ repositories inherit these rules and override them only where they have a specif
 | Report a website, account or linking bug | Open an issue in [`website`](https://github.com/openpak/website/issues) or [`account`](https://github.com/openpak/account/issues) |
 | Report a Switch Patcher, Harbor or app bug | Open an issue in [`switch-patcher`](https://github.com/openpak/switch-patcher/issues), [`harbor`](https://github.com/openpak/harbor/issues) or [`app`](https://github.com/openpak/app/issues) — report OpenPak fork bugs to the OpenPak fork, not upstream |
 | Pick up a bounded starter task | Browse the [Contributor backlog](https://docs.openpak.org/contributors/backlog/) and [Repository quickstarts](https://docs.openpak.org/contributors/quickstarts/) |
-| Ask a quick question | [OpenPak Discord](https://discord.gg/nMhjnsB6F6) |
+| Ask a quick question | [OpenPak Discord](https://discord.gg/dmztkueT5u) |
 | Report a security vulnerability | **Never in public.** Follow [SECURITY.md](SECURITY.md) |
 
 ## Repository ownership
