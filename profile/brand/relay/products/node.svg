@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>OpenPak Node</title>
+  <defs><linearGradient id="tint" x2="0" y2="1"><stop stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs><path fill="#205675" d="M64 5C110 5 123 18 123 64S110 123 64 123 5 110 5 64 18 5 64 5Z"/><path fill="url(#tint)" d="M64 5C110 5 123 18 123 64S110 123 64 123 5 110 5 64 18 5 64 5Z"/>
+  <path transform="translate(6 -4)" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="M48 43A9 9 0 1 0 66 43A9 9 0 1 0 48 43M25 88A9 9 0 1 0 43 88A9 9 0 1 0 25 88M71 88A9 9 0 1 0 89 88A9 9 0 1 0 71 88M57 53V66L38 79M57 66L76 79"/>
+</svg>

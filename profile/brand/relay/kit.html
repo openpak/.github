@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenPak · Relay</title>
+<link rel="stylesheet" href="identity.css">
+<style>
+*{box-sizing:border-box}
+body{max-width:980px;margin:auto;padding:20px 3%;background:white;color:var(--op-ink);font:500 14px/1.5 var(--op-type)}
+section,header,aside,footer{display:flex;align-items:center;justify-content:space-between}
+header a{width:50%;text-align:center;padding:8% 0}
+header a:last-child{background:var(--op-ink);border-radius:20px}
+header img{width:72%}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+section{margin:18px 0 28px;border-radius:12px;overflow:hidden}
+section span{padding:15px 2%;width:25%;color:white;font-size:13px}
+section span:nth-child(n+3){color:var(--op-ink)}
+main{display:grid;grid-template-columns:repeat(6,1fr);row-gap:22px}
+main a{display:grid;justify-items:center;gap:4px;font-size:13px}
+main img{width:clamp(54px,9vw,76px)}
+aside{margin:30px 0 20px;gap:18px;justify-content:start;padding:22px;border-radius:18px;background:#22252c;color:#fff}
+aside img{border-radius:50%;vertical-align:middle}
+aside b{font-size:16px}
+aside small{font-size:10px;background:#515fc7;padding:2px 5px;border-radius:4px}
+aside div{flex:1}
+aside p{margin:4px 0;color:#e3e7ed}
+footer{padding:8px 0;color:#006e6a}
+@media(max-width:600px){main{grid-template-columns:repeat(3,1fr)}main a{font-size:12px}section span{font-size:11px}aside{padding:14px;gap:10px}aside a img{width:72px}aside>img{display:none}footer{font-size:12px}}
+</style>
+<body>
+<header><a href="lockup-light.svg" download><img src="lockup-light.svg" alt="OpenPak on light"></a><a href="lockup-dark.svg" download><img src="lockup-dark.svg" alt="OpenPak on dark"></a></header>
+<section><span style="background:#142938">Ink<br>#142938</span><span style="background:#007d79">Jade<br>#007D79</span><span style="background:#53d3c4">Ice<br>#53D3C4</span><span style="background:#f5f7f9">Mist<br>#F5F7F9</span></section>
+<main>
+<a href="products/app.svg" download><img src="products/app.svg" alt="">App</a>
+<a href="products/website.svg" download><img src="products/website.svg" alt="">Website</a>
+<a href="products/console.svg" download><img src="products/console.svg" alt="">Console</a>
+<a href="products/node.svg" download><img src="products/node.svg" alt="">Node</a>
+<a href="products/account.svg" download><img src="products/account.svg" alt="">Account</a>
+<a href="products/chat.svg" download><img src="products/chat.svg" alt="">Chat</a>
+<a href="products/news.svg" download><img src="products/news.svg" alt="">News</a>
+<a href="products/openverse.svg" download><img src="products/openverse.svg" alt="">OpenVerse</a>
+<a href="products/saves.svg" download><img src="products/saves.svg" alt="">Saves</a>
+<a href="products/dashboard.svg" download><img src="products/dashboard.svg" alt="">Dashboard</a>
+<a href="products/status.svg" download><img src="products/status.svg" alt="">Status</a>
+<a href="products/mods.svg" download><img src="products/mods.svg" alt="">Mods</a>
+<a href="products/pakka-512.png" download><img style="border-radius:26%" src="products/pakka-512.png" alt="">Pakka</a>
+<a href="products/achievements.svg" download><img src="products/achievements.svg" alt="">Achievements</a>
+<a href="products/leaderboards.svg" download><img src="products/leaderboards.svg" alt="">Leaderboards</a>
+<a href="products/openkart.svg" download><img src="products/openkart.svg" alt="">OpenKart</a>
+<a href="products/openmaker.svg" download><img src="products/openmaker.svg" alt="">OpenMaker</a>
+<a href="products/opensplat.svg" download><img src="products/opensplat.svg" alt="">OpenSplat</a>
+</main>
+<aside>
+<a href="pakka-discord.png" download><img width="112" src="products/pakka-512.png" alt="Download Pakka’s Discord avatar"></a>
+<img width="40" src="products/pakka-512.png" alt="">
+<div><b>Pakka</b> &nbsp;<small>APP</small><p>Hi, I’m Pakka. Which console are you setting up?</p></div>
+</aside>
+<footer><a href="openpak.svg" download>OpenPak SVG ↓</a><a href="pakka-discord.png" download>Pakka PNG ↓</a><a href="index.html">Website preview →</a></footer>
+</body></html>
