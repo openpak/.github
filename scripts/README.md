@@ -28,7 +28,7 @@ self-test: `scripts/tests/dedup-lint-test.sh`.
 
 ## Documentation impact
 
-Call `openpak/.github/.github/workflows/docs-impact.yml@85e432a8d6b109f5a4ae2a35a953036068ab4175` from a job with
+Call `openpak/.github/.github/workflows/docs-impact.yml@e0d04df07a3aba9f474376513a9b434e176388c1` from a job with
 read-only contents access on branch pushes and pull requests (include the edited event).
 The checker passes optional GitHub authorization headers to curl on standard input.
 The workflow reads the event and Git history without running contributor code.
