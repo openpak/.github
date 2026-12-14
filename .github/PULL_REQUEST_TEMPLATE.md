@@ -23,3 +23,10 @@
 - [ ] Protocol facts introduced here cite their source (and update `docs/provenance.md` where applicable)
 - [ ] No game files, firmware, keys, certificates, credentials, player data or raw unredacted captures are included
 - [ ] Contribution is submitted under this repository's `LICENSE`
+
+## Documentation impact
+
+<!-- Add one Docs: line outside this comment. Use a changed path (Docs: local README.md),
+a published documentation commit (Docs: openpak/docs@<SHA>) or a specific explanation
+(Docs: none - <why readers need no changes>). Review setup, troubleshooting, API,
+compatibility and deployment guides as applicable. Include the line in code pushes too. -->
