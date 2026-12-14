@@ -1,0 +1,11 @@
+name: Review documentation
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    types: [opened, edited, reopened, synchronize, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  docs:
+    uses: openpak/.github/.github/workflows/docs-impact.yml@6c8dab690f480f9fc280a70c5199922d17dd16f0
