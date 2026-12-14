@@ -36,3 +36,13 @@ See [documentation review](https://docs.openpak.org/contributors/conventions/#do
 Test with `PYTHONPATH=scripts python3 -m unittest discover -s scripts/tests -p test_docs_gate.py`.
 When changing the checker, pin the workflow's tools checkout to the tested checker commit
 and publish a new immutable workflow tag.
+
+## Secret checks
+
+Call the reusable `.github/workflows/secret-check.yml` workflow by full commit SHA
+on branch pushes and pull requests with read-only contents permission. It checks
+outgoing changes with a digest-verified Gitleaks release. It does not publish
+scanner output. Review failures privately with the same version and full redaction.
+New branches use the common ancestor with the default branch. The check runs
+after submission and complements local pre-push scanning. It does not reject
+a push at the server or scan all previous history.
