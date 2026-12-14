@@ -21,6 +21,19 @@ repositories inherit these rules and override them only where they have a specif
 | Ask a quick question | [OpenPak Discord](https://discord.gg/dmztkueT5u) |
 | Report a security vulnerability | **Never in public.** Follow [SECURITY.md](SECURITY.md) |
 
+## Build inputs and permissions
+
+Pin remote GitHub Actions and reusable workflows to a full commit SHA. Keep the upstream
+version in a comment so reviewers can compare updates. Declare workflow token permissions
+explicitly. Start with read access to repository contents and grant publishing permissions
+only to jobs that need them.
+
+Pin external container base images by digest. For multi-platform builds, use the index
+digest and check that it includes each target architecture. Review refreshes regularly,
+including builder stages. Run services as an explicit unprivileged user. Before changing
+the user of an existing service, check volume ownership, writable paths and port bindings.
+Document any exception alongside the build definition.
+
 ## Repository ownership
 
 OpenPak is not a monorepo: **each service, client and emulator is its own repository** with its

@@ -1,7 +1,7 @@
 name: dedup-lint
 
 # Reusable. A console adapter calls this from its own repo:
-#   jobs: { lint: { uses: openpak/.github/.github/workflows/dedup-lint.yml@main } }
+#   jobs: { lint: { uses: openpak/.github/.github/workflows/dedup-lint.yml@<reviewed-commit> } }
 # It fails when the repo adds a table or column that stores a player's name, display name, nickname, email, country,
 # birthday, language, timezone or Mii as a first source, unless .dedup-allow in the repo names it with a reason.
 # Board card openpak/prds#131 (phase 10). The checker is scripts/dedup-lint.py in this repo.
@@ -15,9 +15,11 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           repository: openpak/.github
+          ref: 16db384f865b51480ca8b8e3d27d103a03064212
+          persist-credentials: false
           path: .dedup-tools
       - run: python3 -I .dedup-tools/scripts/dedup-lint.py .
