@@ -8,4 +8,4 @@ permissions:
   contents: read
 jobs:
   docs:
-    uses: openpak/.github/.github/workflows/docs-impact.yml@6c8dab690f480f9fc280a70c5199922d17dd16f0
+    uses: openpak/.github/.github/workflows/docs-impact.yml@85e432a8d6b109f5a4ae2a35a953036068ab4175
