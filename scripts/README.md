@@ -19,7 +19,7 @@ permissions:
   contents: read
 jobs:
   lint:
-    uses: openpak/.github/.github/workflows/dedup-lint.yml@main
+    uses: openpak/.github/.github/workflows/dedup-lint.yml@85e432a8d6b109f5a4ae2a35a953036068ab4175
 ```
 
 `.dedup-allow` at the repo root: `table.column  # reason`, one per line, the reason is mandatory (game data, a
@@ -28,8 +28,9 @@ self-test: `scripts/tests/dedup-lint-test.sh`.
 
 ## Documentation impact
 
-Call `openpak/.github/.github/workflows/docs-impact.yml@docs-gate-v1` from a job with
+Call `openpak/.github/.github/workflows/docs-impact.yml@85e432a8d6b109f5a4ae2a35a953036068ab4175` from a job with
 read-only contents access on branch pushes and pull requests (include the edited event).
+The checker passes optional GitHub authorization headers to curl on standard input.
 The workflow reads the event and Git history without running contributor code.
 See [documentation review](https://docs.openpak.org/contributors/conventions/#documentation-review).
 Test with `PYTHONPATH=scripts python3 -m unittest discover -s scripts/tests -p test_docs_gate.py`.

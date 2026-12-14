@@ -1,6 +1,8 @@
+import os
+import subprocess
 import unittest
 from unittest.mock import patch
-from docs_gate import check
+from docs_gate import check, published
 
 
 class Gate(unittest.TestCase):
@@ -22,3 +24,26 @@ class Gate(unittest.TestCase):
             check(["a.go"], "Docs: openpak/docs@1234567")
         with patch("docs_gate.published", return_value=False), self.assertRaises(ValueError):
             check(["a.go"], "Docs: openpak/docs@1234567")
+
+    def test_authentication_not_in_failure_diagnostics(self):
+        def fail(args, *, input):
+            self.assertEqual(input, b"Authorization: Bearer synthetic-value\n")
+            self.assertEqual(args[-3:-1], ["--header", "@-"])
+            raise subprocess.CalledProcessError(28, args)
+
+        with patch.dict(os.environ, GH_TOKEN="synthetic-value"), patch(
+            "docs_gate.subprocess.check_output", side_effect=fail
+        ), self.assertRaises(subprocess.CalledProcessError) as error:
+            published("1234567")
+        self.assertNotIn("synthetic-value", str(error.exception))
+
+    def test_public_lookup_without_authentication(self):
+        with patch.dict(os.environ, GH_TOKEN=""), patch(
+            "docs_gate.subprocess.check_output",
+            side_effect=[b'{"status":"identical"}', b'{"files":[{"filename":"docs/test.md"}]}'],
+        ) as fetch:
+            self.assertTrue(published("1234567"))
+        self.assertEqual(fetch.call_count, 2)
+        for call in fetch.call_args_list:
+            self.assertNotIn("--header", call.args[0])
+            self.assertEqual(call.kwargs["input"], b"")

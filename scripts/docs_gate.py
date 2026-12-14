@@ -14,12 +14,19 @@ def git(*args):
 def published(sha):
     url = f"https://api.github.com/repos/openpak/docs/compare/{sha}...main"
     args = ["curl", "-fsS", "--max-time", "25"]
-    if os.getenv("GH_TOKEN"):
-        args += ["-H", "Authorization: Bearer " + os.environ["GH_TOKEN"]]
-    result = json.loads(subprocess.check_output([*args, url]))
+    # Keep authentication out of process arguments and CalledProcessError.
+    headers = b""
+    if token := os.getenv("GH_TOKEN"):
+        args += ["--header", "@-"]
+        headers = f"Authorization: Bearer {token}\n".encode()
+
+    def fetch(endpoint):
+        return json.loads(subprocess.check_output([*args, endpoint], input=headers))
+
+    result = fetch(url)
     return result["status"] in ("ahead", "identical") and any(
-        f["filename"].startswith("docs/") for f in json.loads(
-            subprocess.check_output([*args, f"https://api.github.com/repos/openpak/docs/commits/{sha}"])
+        f["filename"].startswith("docs/") for f in fetch(
+            f"https://api.github.com/repos/openpak/docs/commits/{sha}"
         )["files"]
     )
 
