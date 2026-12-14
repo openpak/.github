@@ -25,3 +25,13 @@ jobs:
 `.dedup-allow` at the repo root: `table.column  # reason`, one per line, the reason is mandatory (game data, a
 per-network field, a cache of the core that is watched by `openpak-dedup-check`). Locally: `python3 scripts/dedup-lint.py <repo>`;
 self-test: `scripts/tests/dedup-lint-test.sh`.
+
+## Documentation impact
+
+Call `openpak/.github/.github/workflows/docs-impact.yml@docs-gate-v1` from a job with
+read-only contents access on branch pushes and pull requests (include the edited event).
+The workflow reads the event and Git history without running contributor code.
+See [documentation review](https://docs.openpak.org/contributors/conventions/#documentation-review).
+Test with `PYTHONPATH=scripts python3 -m unittest discover -s scripts/tests -p test_docs_gate.py`.
+When changing the checker, pin the workflow's tools checkout to the tested checker commit
+and publish a new immutable workflow tag.

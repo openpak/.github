@@ -1,0 +1,21 @@
+name: Documentation impact
+on: workflow_call
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: openpak/.github
+          ref: f2962fa5d5fdc764d6a1350182f2308feda5f4d1
+          path: .openpak-docs-check
+          persist-credentials: false
+      - run: python3 -I .openpak-docs-check/scripts/docs_gate.py event
+        env:
+          GH_TOKEN: ${{ github.token }}
